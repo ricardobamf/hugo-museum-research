@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Museum Online Lookup"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "A research page for exploring related portraits and their origins."
